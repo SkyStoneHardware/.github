@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SkyStoneHardware/.github/main/profile/banner.svg?v=2" alt="SkyStone Hardware" width="100%" />
+<img src="https://raw.githubusercontent.com/SkyStoneHardware/.github/main/profile/skystone-banner.svg" alt="SkyStone Hardware" width="100%" />
 
 <br />
 
