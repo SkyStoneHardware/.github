@@ -27,14 +27,18 @@ Notre ambition : proposer du hardware performant, fiable et soigné, au service 
 <tr>
 <td width="50%" valign="top">
 
-### ◆ Performance
+<img src="https://raw.githubusercontent.com/SkyStoneHardware/.github/main/profile/icons/performance.svg" width="44" alt="" />
+
+### Performance
 Du matériel conçu pour suivre
 le rythme, partie après partie.
 
 </td>
 <td width="50%" valign="top">
 
-### ▲ Fiabilité
+<img src="https://raw.githubusercontent.com/SkyStoneHardware/.github/main/profile/icons/fiabilite.svg" width="44" alt="" />
+
+### Fiabilité
 Des produits pensés pour durer
 et rester constants dans le temps.
 
@@ -43,14 +47,18 @@ et rester constants dans le temps.
 <tr>
 <td width="50%" valign="top">
 
-### ● Design
+<img src="https://raw.githubusercontent.com/SkyStoneHardware/.github/main/profile/icons/design.svg" width="44" alt="" />
+
+### Design
 Une esthétique sobre et soignée,
 jusque dans les moindres détails.
 
 </td>
 <td width="50%" valign="top">
 
-### ■ Communauté
+<img src="https://raw.githubusercontent.com/SkyStoneHardware/.github/main/profile/icons/communaute.svg" width="44" alt="" />
+
+### Communauté
 À l'écoute des joueurs
 pour faire évoluer nos produits.
 
